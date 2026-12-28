@@ -1,26 +1,26 @@
 class Verdictan < Formula
   desc "AI governance gateway CLI"
   homepage "https://verdictan.com"
-  version "0.6.88"
+  version "0.6.89"
   license :cannot_represent
   on_macos do
     on_arm do
-      url "https://github.com/verdictan/packages/releases/download/v0.6.88/verdictan-aarch64-apple-darwin.tar.gz"
-      sha256 "be0bf037cbf9b4559f8241b47f906245e5709d6cad47240fd3e664576620ecd1"
+      url "https://github.com/verdictan/packages/releases/download/v0.6.89/verdictan-aarch64-apple-darwin.tar.gz"
+      sha256 "19a5e80561c8a1c788dbe314f79776e4d565daec418a3359c1a73bba2d0ffdf1"
     end
     on_intel do
-      url "https://github.com/verdictan/packages/releases/download/v0.6.88/verdictan-x86_64-apple-darwin.tar.gz"
-      sha256 "2a01e8d4901ecec6243354534ccb8c7954b9b69b45860b38c53c2919ae1cb513"
+      url "https://github.com/verdictan/packages/releases/download/v0.6.89/verdictan-x86_64-apple-darwin.tar.gz"
+      sha256 "f57836e2dbe19e8e001d1add1414082f171289e605356c726c838f3bc9b452c5"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/verdictan/packages/releases/download/v0.6.88/verdictan-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8cf4c16ebc6b31a1801f549e377c31513b0cc1e75ae5c845cdff2683b53b1e2d"
+      url "https://github.com/verdictan/packages/releases/download/v0.6.89/verdictan-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "149dd52fc23311a458de8221d328fc4824db48a22e9b723a860baa50dd1237fe"
     end
     on_intel do
-      url "https://github.com/verdictan/packages/releases/download/v0.6.88/verdictan-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "467fb108011931cd5bbf6767617806298a435b6822ef2ee0ef7f65e9789c0231"
+      url "https://github.com/verdictan/packages/releases/download/v0.6.89/verdictan-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b854d12473525d0b22ccea11b4bf38e267a2f050594d4638deaa82ce9bd12309"
     end
   end
   def install
