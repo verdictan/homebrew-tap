@@ -1,6 +1,6 @@
 class VerdictanSdk < Formula
   desc "C and C++ clients for the Verdictan gateway and API"
-  homepage "https://github.com/verdictan/sdk"
+  homepage "https://verdictan.com/docs/api/"
   url "https://github.com/verdictan/sdk/archive/refs/tags/v0.1.2.tar.gz"
   sha256 "7b6c13cdb3eef32252329865902023121aec2ec4e5d4f742ddd254caa2e28db3"
   license "MIT"
