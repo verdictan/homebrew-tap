@@ -1,6 +1,6 @@
 cask "kalkidan" do
-  version "0.2.208"
-  sha256 "c580e421710abdd401d823be4d33e4a20ef2bb3d945e295742ea215e7b6e93b3"
+  version "0.2.209"
+  sha256 "6c8b8de750547fcbda62befac86a95d15641e21040937ef5320b5ad0964f0b61"
 
   url "https://github.com/verdictan/packages/releases/download/kalkidan-v#{version}/Kalkidan-#{version}-mac-arm64.dmg"
   name "Kalkidan"
